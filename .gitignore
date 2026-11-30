@@ -1,2 +1,5 @@
 # Operating System files
 .DS_Store
+
+# secrets
+.env
