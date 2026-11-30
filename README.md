@@ -1,2 +1,2 @@
 ### ImageJ macro for the analysis of microscopy images
-The .ijm file contains a script that 
+The .ijm file contains a script that aims to take stitched epifluorescence microscopy images from air-liquid interface cortical organoid slices taken at 40x magnification, and count the number of apoptotic cells in these slices. To do this, it used DAPI as a marker for cells to get a mask of the organoid itself (technically, DAPI marks nuclei, but an approximation of organoid shape sufficed).
